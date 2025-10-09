@@ -1,0 +1,242 @@
+[
+  {
+    "id": 1,
+    "name": "Thailand",
+    "capital": "Bangkok",
+    "region": "Asia",
+    "population": "70,000,000",
+    "area_km2": "513,120",
+    "currency": "Thai Baht (THB)",
+    "language": "Thai",
+    "facts": [
+      "Thailand is known as the 'Land of Smiles'.",
+      "It is the only Southeast Asian country never colonized by a European power.",
+      "Songkran (Thai New Year) is celebrated with a nationwide water fight."
+    ],
+    "flag": "https://flagcdn.com/w320/th.png"
+  },
+  {
+    "id": 2,
+    "name": "Pakistan",
+    "capital": "Islamabad",
+    "region": "Asia",
+    "population": "255,220,000",
+    "area_km2": "881,913",
+    "currency": "Pakistani Rupee (PKR)",
+    "language": "Urdu, English",
+    "facts": [
+      "Pakistan is home to five of the world’s 14 highest peaks, including K2.",
+      "The Indus Valley Civilization, one of the oldest in the world, originated here over 5,000 years ago.",
+      "It has the world’s largest continuous irrigation system."
+    ],
+    "flag": "https://flagcdn.com/w320/pk.png"
+  },
+  {
+    "id": 3,
+    "name": "Germany",
+    "capital": "Berlin",
+    "region": "Europe",
+    "population": "84,075,075",
+    "area_km2": "357,022",
+    "currency": "Euro (EUR)",
+    "language": "German",
+    "facts": [
+      "Germany is Europe’s largest economy and a leader in engineering and renewable energy.",
+      "It has produced world-famous composers like Beethoven and philosophers like Kant.",
+      "The Autobahn highway system has stretches with no speed limits."
+    ],
+    "flag": "https://flagcdn.com/w320/de.png"
+  },
+  {
+    "id": 4,
+    "name": "Brazil",
+    "capital": "Brasília",
+    "region": "South America",
+    "population": "212,812,405",
+    "area_km2": "8,515,767",
+    "currency": "Brazilian Real (BRL)",
+    "language": "Portuguese",
+    "facts": [
+      "Brazil is the largest country in South America and home to the Amazon Rainforest.",
+      "It is the world’s largest producer of coffee.",
+      "Football (soccer) is the most popular sport, and Brazil has won the FIFA World Cup five times."
+    ],
+    "flag": "https://flagcdn.com/w320/br.png"
+  },
+  {
+    "id": 5,
+    "name": "Japan",
+    "capital": "Tokyo",
+    "region": "Asia",
+    "population": "123,000,000",
+    "area_km2": "377,975",
+    "currency": "Japanese Yen (JPY)",
+    "language": "Japanese",
+    "facts": [
+      "Japan consists of over 6,800 islands, with Honshu being the largest.",
+      "It is a global leader in technology, robotics, and automobiles.",
+      "Cherry blossoms (sakura) are a national symbol celebrated every spring."
+    ],
+    "flag": "https://flagcdn.com/w320/jp.png"
+  },
+  {
+    "id": 6,
+    "name": "United States",
+    "capital": "Washington, D.C.",
+    "region": "North America",
+    "population": "342,000,000",
+    "area_km2": "9,525,067",
+    "currency": "US Dollar (USD)",
+    "language": "English",
+    "facts": [
+      "The United States is the world’s third-largest country by population and area.",
+      "It has the largest economy in the world with Silicon Valley as a tech hub.",
+      "The Statue of Liberty in New York is a global symbol of freedom."
+    ],
+    "flag": "https://flagcdn.com/w320/us.png"
+  },
+  {
+    "id": 7,
+    "name": "India",
+    "capital": "New Delhi",
+    "region": "Asia",
+    "population": "1,445,000,000",
+    "area_km2": "3,287,263",
+    "currency": "Indian Rupee (INR)",
+    "language": "Hindi, English",
+    "facts": [
+      "India is the world’s most populous country as of 2023, surpassing China.",
+      "It is known as the birthplace of yoga and Buddhism.",
+      "Bollywood is the largest film industry in the world."
+    ],
+    "flag": "https://flagcdn.com/w320/in.png"
+  },
+  {
+    "id": 8,
+    "name": "United Kingdom",
+    "capital": "London",
+    "region": "Europe",
+    "population": "68,900,000",
+    "area_km2": "243,610",
+    "currency": "Pound Sterling (GBP)",
+    "language": "English",
+    "facts": [
+      "The UK is made up of England, Scotland, Wales, and Northern Ireland.",
+      "It has a constitutional monarchy with King Charles III as the monarch.",
+      "Shakespeare, the world’s most famous playwright, was from England."
+    ],
+    "flag": "https://flagcdn.com/w320/gb.png"
+  },
+  {
+    "id": 9,
+    "name": "France",
+    "capital": "Paris",
+    "region": "Europe",
+    "population": "65,700,000",
+    "area_km2": "643,801",
+    "currency": "Euro (EUR)",
+    "language": "French",
+    "facts": [
+      "France is the most visited country in the world for tourism.",
+      "The Eiffel Tower is its most iconic landmark.",
+      "It is famous for cuisine, fashion, and art, including the Louvre Museum."
+    ],
+    "flag": "https://flagcdn.com/w320/fr.png"
+  },
+  {
+    "id": 10,
+    "name": "China",
+    "capital": "Beijing",
+    "region": "Asia",
+    "population": "1,409,000,000",
+    "area_km2": "9,596,961",
+    "currency": "Chinese Yuan (CNY)",
+    "language": "Mandarin Chinese",
+    "facts": [
+      "China is the world’s second-largest economy.",
+      "It is home to the Great Wall, one of the Seven Wonders of the World.",
+      "Tea was first cultivated in China over 4,000 years ago."
+    ],
+    "flag": "https://flagcdn.com/w320/cn.png"
+  },
+  {
+    "id": 11,
+    "name": "Canada",
+    "capital": "Ottawa",
+    "region": "North America",
+    "population": "41,100,000",
+    "area_km2": "9,984,670",
+    "currency": "Canadian Dollar (CAD)",
+    "language": "English, French",
+    "facts": [
+      "Canada is the second-largest country in the world by area.",
+      "It has the longest coastline of any country.",
+      "Niagara Falls is one of Canada’s most famous natural attractions."
+    ],
+    "flag": "https://flagcdn.com/w320/ca.png"
+  },
+  {
+    "id": 12,
+    "name": "Australia",
+    "capital": "Canberra",
+    "region": "Oceania",
+    "population": "27,200,000",
+    "area_km2": "7,692,024",
+    "currency": "Australian Dollar (AUD)",
+    "language": "English",
+    "facts": [
+      "Australia is both a continent and a country.",
+      "It is home to unique wildlife like kangaroos and koalas.",
+      "The Great Barrier Reef is the largest coral reef system in the world."
+    ],
+    "flag": "https://flagcdn.com/w320/au.png"
+  },
+  {
+    "id": 13,
+    "name": "Italy",
+    "capital": "Rome",
+    "region": "Europe",
+    "population": "59,000,000",
+    "area_km2": "301,340",
+    "currency": "Euro (EUR)",
+    "language": "Italian",
+    "facts": [
+      "Italy is known for its ancient Roman civilization.",
+      "It is the birthplace of pizza and pasta.",
+      "Rome is home to the Vatican City, the world’s smallest independent state."
+    ],
+    "flag": "https://flagcdn.com/w320/it.png"
+  },
+  {
+    "id": 14,
+    "name": "Russia",
+    "capital": "Moscow",
+    "region": "Europe/Asia",
+    "population": "144,800,000",
+    "area_km2": "17,098,242",
+    "currency": "Russian Ruble (RUB)",
+    "language": "Russian",
+    "facts": [
+      "Russia is the largest country in the world by area.",
+      "It spans 11 time zones across Europe and Asia.",
+      "Lake Baikal in Siberia is the world’s deepest freshwater lake."
+    ],
+    "flag": "https://flagcdn.com/w320/ru.png"
+  },
+  {
+    "id": 15,
+    "name": "Saudi Arabia",
+    "capital": "Riyadh",
+    "region": "Asia",
+    "population": "37,800,000",
+    "area_km2": "2,149,690",
+    "currency": "Saudi Riyal (SAR)",
+    "language": "Arabic",
+    "facts": [
+      "Saudi Arabia is the birthplace of Islam and home to Mecca and Medina.",
+      "It has the world’s largest oil reserves.",
+      "The Rub' al Khali (Empty Quarter) is the largest continuous sand desert."
+    ],
+    "flag": "https://flagcdn.com/w320/sa.png"
+  }
+]
