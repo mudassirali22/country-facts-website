@@ -25,7 +25,7 @@ const Footer = () => {
               <li><NavLink to="/" className="hover:text-white">Home</NavLink></li>
               <li><NavLink to="/about" className="hover:text-white">About</NavLink></li>
               <li><NavLink to="/contact" className="hover:text-white">Contact</NavLink></li>
-              <li><NavLink to="countries" className="hover:text-white">Country</NavLink></li>
+              <li><NavLink to="countries" className="hover:text-white">Countries</NavLink></li>
             </ul>
           </div>
         </div>

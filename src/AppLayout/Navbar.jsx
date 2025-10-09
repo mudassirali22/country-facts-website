@@ -28,7 +28,7 @@ const Navbar = () => {
             to="/countries"
             className={({ isActive }) => `hover:text-white ${isActive ? "text-gray-800 underline" : ""}`}
           >
-            Country
+            Countries
           </NavLink>
 
           <NavLink
@@ -66,7 +66,7 @@ const Navbar = () => {
             to="/countries"
             className={({ isActive }) => `hover:text-white ${isActive ? "text-gray-800 underline" : ""}`}
           >
-            Country
+            Countries
           </NavLink>
 
           <NavLink
